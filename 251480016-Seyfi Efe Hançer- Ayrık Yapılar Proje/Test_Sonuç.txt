@@ -1,0 +1,26 @@
+Veri Seti: Iris | Özellik Sayısı (n): 4 | Toplam Alt Küme (2^n - 1): 15
+------------------------------------------------------------------------------
+Algoritma            | Accuracy | F1-Score | Süre (sn)  | Değerlendirilen
+------------------------------------------------------------------------------
+Exhaustive Search    | 0.9556   | 0.9554   | 0.052967   | 15
+Greedy Search        | 0.9333   | 0.9333   | 0.020295   | 7
+Branch and Bound     | 0.9556   | 0.9554   | 0.048746   | 16 (Budanan: 7)
+
+Seçilen Özellikler:
+• Exhaustive: ['sepal length (cm)', 'petal length (cm)', 'petal width (cm)']
+• Greedy:     ['petal length (cm)']
+• B&B:        ['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)']
+
+
+Veri Seti: Wine | Özellik Sayısı (n): 4 | Toplam Alt Küme (2^n - 1): 15
+------------------------------------------------------------------------------
+Algoritma            | Accuracy | F1-Score | Süre (sn)  | Değerlendirilen
+------------------------------------------------------------------------------
+Exhaustive Search    | 0.7963   | 0.7963   | 0.047333   | 15
+Greedy Search        | 0.7963   | 0.7963   | 0.024927   | 10
+Branch and Bound     | 0.7963   | 0.7963   | 0.040370   | 14 (Budanan: 7)
+
+Seçilen Özellikler:
+• Exhaustive: ['alcohol', 'malic_acid', 'ash']
+• Greedy:     ['alcohol', 'malic_acid', 'ash']
+• B&B:        ['alcohol', 'malic_acid', 'ash']
